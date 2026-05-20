@@ -1,0 +1,16 @@
+pipeline:
+  name: YAML Example ## A name for the pipeline.
+  identifier: YAML_Example ## A unique Id for the pipeline.
+  projectIdentifier: default ## Specify the project this pipeline belongs to.
+  orgIdentifier: default ## Specify the organization this pipeline belongs to.
+  tags: {}
+  description:
+  stages: ## Contains the stage definitions.
+    - stage: ...
+    - stage: ...
+  notificationRules:
+  flowControl:
+  properties:
+  timeout:
+  variables: ## Contains pipeline variables. Stage and step variables are defined within their own sections.
+    -
